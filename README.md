@@ -1,4 +1,3 @@
-# brute-force-medusa-kali
 # Brute Force com Medusa no Kali Linux
 
 Simulação de ataque de força bruta usando o **Medusa**, em um ambiente de laboratório isolado (Kali Linux atacando uma VM Metasploitable2), contra três serviços diferentes: **FTP**, **Web (DVWA)** e **SMB**.
